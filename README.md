@@ -1,6 +1,6 @@
 # 💫 Who am I
 Viresh Rishi Sheoratan, frontend developer from Amstelveen with a passion for CSS and creative web development. I recently graduated **cum laude** with an Associate degree in Frontend Design & Development at the Hogeschool van Amsterdam. I specialize in semantic HTML, modern CSS architecture and accessible interfaces, and I turn designs into clean, reusable components that work for every user.
- 
+  
 Check out some of my blogs:
 - [CSS color functions & relative colors](https://vsheo.github.io/i-love-web/CSS-color-generator/)
 - [Sveltekit remote functions](https://vsheo.github.io/i-love-web/Sveltekit-remote-functions/)
